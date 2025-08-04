@@ -1,73 +1,69 @@
-# Getting Started with Create React App
+Grea
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Full-stack application with a Laravel backend and React frontend.
 
-## Available Scripts
+------------------------------------------------------------
+1. Clone the Repository
+------------------------------------------------------------
 
-In the project directory, you can run:
+git clone https://github.com/Rojeets/Grea.git
+cd Grea
 
-### `npm start`
+------------------------------------------------------------
+2. Backend Setup (Laravel)
+------------------------------------------------------------
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+cd backend
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+# Install PHP dependencies
+composer install
 
-### `npm test`
+# Copy .env file
+cp .env.example .env
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+# Edit the .env file with your DB settings (DB_DATABASE, DB_USERNAME, DB_PASSWORD)
 
-### `npm run build`
+# Generate application key
+php artisan key:generate
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+# Run migrations and seeders
+php artisan migrate --seed
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+# Serve the backend
+php artisan serve
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+# Laravel backend will run at http://127.0.0.1:8000
 
-### `npm run eject`
+------------------------------------------------------------
+3. Frontend Setup (React)
+------------------------------------------------------------
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+# Open a new terminal and go back to the main folder
+cd ..
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+# Install Node.js dependencies
+npm install
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+# Start the React development server
+npm start
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+# React frontend will run at http://localhost:3000
 
-## Learn More
+------------------------------------------------------------
+4. Notes
+------------------------------------------------------------
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+- Ensure PHP, Composer, Node.js, and npm are installed on your system.
+- Make sure your MySQL or other database server is running and credentials in `.env` are correct.
+- Run backend and frontend servers at the same time in separate terminals.
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+------------------------------------------------------------
+5. Project Structure
+------------------------------------------------------------
 
-### Code Splitting
+Grea/
+├── backend/        => Laravel backend
+└── (root folder)   => React frontend
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
-# Grea
-# Grea
-# Grea
+------------------------------------------------------------
+Happy Coding! 🚀
